@@ -1,0 +1,184 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #101111;
+}
+
+body {
+  background: #f9f9f9;
+}
+
+.app-bg {
+    background: #f4f7fb;
+    font-family: 'Inter', sans-serif;
+}
+/* SIDEBAR */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 80px;
+    height: 100vh;
+    background: #1e293b;
+    padding-top: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+.side-item {
+    color: #8ea0b8;
+    font-size: 22px;
+    padding: 18px;
+    border-radius: 12px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.side-item:hover {
+    background: #334155;
+    color: #fff;
+}
+
+.side-item.active {
+    background: #3b82f6;
+    color: white;
+}
+
+/* Logout button */
+.logout-btn {
+    margin-top: auto;
+    margin-bottom: 25px;
+    background: #ef4444;
+    border: none;
+    padding: 12px 14px;
+    border-radius: 12px;
+    color: white;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.logout-btn:hover {
+    background: #dc2626;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    margin-left: 100px;
+    margin-right: 50px;
+    padding: 25px 25px;
+    flex-grow: 1;
+}
+
+.page-title {
+    
+    padding: 40px;
+    position: relative;
+    font-size: 2rem;
+    font-weight: 700;
+    z-index: 10;
+}
+
+/* TABLE STYLE */
+.table-card {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+#productsTable {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#productsTable thead th {
+    background-color: #ffffff;
+    color: #000;
+    padding: 12px;
+    font-weight: 600;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+#productsTable tbody td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+#productsTable tbody tr:hover {
+    background-color: #f7f7f7;
+}
+
+.icon-btn {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+.action-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* INPUT */
+input[type="text"], input[type="number"] {
+    width: 90%;
+    padding: 8px;
+    border: 1px solid #000;
+    border-radius: 4px;
+}
+
+/* ALERT POPUP */
+.alert {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    min-width: 300px;
+    padding: 20px 25px;
+    background: #616161ff;
+    color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+    text-align: center;
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 3000;
+}
+
+.alert.show {
+    display: flex;
+}
+
+.alert-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.alert button {
+    flex: 1;
+    padding: 8px 0;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#alertConfirmBtn {
+    background: #05be30ff;
+    color: #fff;
+}
+
+#alertCancelBtn {
+    background: #6c757d;
+    color: white;
+}
