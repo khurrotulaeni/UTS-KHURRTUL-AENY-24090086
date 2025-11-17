@@ -10,10 +10,10 @@
 
 ### 2. Link
 
-* **Link GitHub Repository:**
+* **Link GitHub Repository:*https://github.com/khurrotulaeni/UTS-KHURRTUL-AENY-24090086.git*
     ``
 
-* **Link GitHub Pages (Aplikasi Online):**
+* **Link GitHub Pages (Aplikasi Online):* https://khurrotulaeni.github.io/UTS-KHURRTUL-AENY-24090086/*
      ``
 
     
